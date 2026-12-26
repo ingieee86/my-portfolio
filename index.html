@@ -79,9 +79,9 @@
     <section class="section video-section" id="video">
       <div class="section-heading"><div><p class="section-kicker">02 / ВИЗУАЛЬНЫЙ КОНТЕНТ</p><h2>Съёмка и<br>монтаж<span class="lime">.</span></h2></div><p>Видеоработы: съёмка, монтаж и работа с визуальной подачей.</p></div>
       <div class="video-grid">
-        <article class="video-card"><div class="video-frame"><video controls playsinline preload="metadata" poster="images/video-posters/video-01.jpg"><source src="videos/video-01.mp4" type="video/mp4">Твой браузер не поддерживает воспроизведение видео.</video></div><div class="video-caption"><span>VIDEO / 01</span><strong>Съёмка и монтаж</strong></div></article>
-        <article class="video-card"><div class="video-frame"><video controls playsinline preload="metadata" poster="images/video-posters/video-02.jpg"><source src="videos/video-02.mp4" type="video/mp4">Твой браузер не поддерживает воспроизведение видео.</video></div><div class="video-caption"><span>VIDEO / 02</span><strong>Съёмка и монтаж</strong></div></article>
-        <article class="video-card"><div class="video-frame"><video controls playsinline preload="metadata" poster="images/video-posters/video-03.jpg"><source src="videos/video-03.mp4" type="video/mp4">Твой браузер не поддерживает воспроизведение видео.</video></div><div class="video-caption"><span>VIDEO / 03</span><strong>Съёмка и монтаж</strong></div></article>
+        <article class="video-card"><div class="video-frame"><video controls playsinline preload="metadata" poster="video-01.jpg"><source src="video-01.mp4" type="video/mp4">Твой браузер не поддерживает воспроизведение видео.</video></div><div class="video-caption"><span>VIDEO / 01</span><strong>Съёмка и монтаж</strong></div></article>
+        <article class="video-card"><div class="video-frame"><video controls playsinline preload="metadata" poster="video-02.jpg"><source src="video-02.mp4" type="video/mp4">Твой браузер не поддерживает воспроизведение видео.</video></div><div class="video-caption"><span>VIDEO / 02</span><strong>Съёмка и монтаж</strong></div></article>
+        <article class="video-card"><div class="video-frame"><video controls playsinline preload="metadata" poster="video-03.jpg"><source src="video-03.mp4" type="video/mp4">Твой браузер не поддерживает воспроизведение видео.</video></div><div class="video-caption"><span>VIDEO / 03</span><strong>Съёмка и монтаж</strong></div></article>
       </div>
     </section>
 
@@ -107,16 +107,14 @@
 
     <section class="contact-section" id="contact">
       <div class="contact-top"><span><i class="live-dot"></i> ЕСТЬ ИДЕЯ? ДАВАЙ ОБСУДИМ</span><span>LET'S BUILD SOMETHING</span></div>
-      <div class="contact-layout"><div><h2>Создадим<br>что-то <em>классное.</em></h2><p class="contact-intro">Расскажи, что хочешь сделать. Опиши задачу своими словами — вместе определим подходящий формат.</p><div class="contact-small">ОТВЕЧУ ПО КОНТАКТАМ, КОТОРЫЕ ТЫ ОСТАВИШЬ В ФОРМЕ.</div></div>
-        <form class="contact-form" name="project-request" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/success.html">
-          <input type="hidden" name="form-name" value="project-request">
-          <p class="hidden-field"><label>Не заполняйте это поле: <input name="bot-field"></label></p>
+      <div class="contact-layout"><div><h2>Создадим<br>что-то <em>классное.</em></h2><p class="contact-intro">Расскажи, что хочешь сделать. Опиши задачу своими словами — вместе определим подходящий формат.</p><div class="contact-small">ЗАЯВКИ ОТПРАВЛЯЮТСЯ ЧЕРЕЗ TELEGRAM.</div></div>
+        <form class="contact-form" id="project-request">
           <label for="client-name">Как к тебе обращаться?</label><input id="client-name" name="name" type="text" placeholder="Твоё имя" autocomplete="name" required>
-          <label for="client-contact">Куда ответить? (Telegram, email или телефон)</label><input id="client-contact" name="contact" type="text" placeholder="@username или email" required>
+          <label for="client-contact">Как с тобой связаться?</label><input id="client-contact" name="contact" type="text" placeholder="Telegram или email" required>
           <label for="project-type">Что нужно сделать?</label><select id="project-type" name="project-type" required><option value="" disabled selected>Выбери направление</option><option>Сайт</option><option>Telegram-бот</option><option>Автоматизация</option><option>Пока не знаю — нужна консультация</option></select>
           <label for="project-details">Пара слов о задаче</label><textarea id="project-details" name="details" rows="4" placeholder="Какая идея, что должно уметь решение?" required></textarea>
-          <button class="button button-lime form-submit" type="submit">Отправить заявку <span>↗</span></button>
-          <p class="form-privacy">Нажимая кнопку, ты отправляешь данные для ответа на заявку. Не указывай пароли и другую конфиденциальную информацию.</p>
+          <button class="button button-lime form-submit" type="submit">Перейти в Telegram <span>↗</span></button>
+          <p class="form-privacy">Откроется Telegram с готовым текстом заявки. Проверь его и нажми «Отправить». Не указывай пароли и другие секретные данные.</p>
         </form>
       </div>
       <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark">D<span>·</span></span><span class="brand-name">DIGITAL<br>DEVELOPER</span></a><span>© 2026 · PERSONAL DIGITAL PORTFOLIO</span><a href="#top">НАВЕРХ ↑</a></footer>

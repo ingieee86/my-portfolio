@@ -16,3 +16,19 @@ modal.addEventListener('click',event=>{if(event.target===modal)modal.close()});
 const progress=document.querySelector('.scroll-progress');
 function updateProgress(){const max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=(max>0?window.scrollY/max*100:0)+'%'}
 window.addEventListener('scroll',updateProgress,{passive:true});updateProgress();
+
+// Заявка открывает личный чат Telegram с подготовленным сообщением.
+const requestForm=document.querySelector('#project-request');
+requestForm.addEventListener('submit',event=>{
+  event.preventDefault();
+  const data=new FormData(requestForm);
+  const message=[
+    'Здравствуйте! Хочу оставить заявку с сайта-портфолио.',
+    `Имя: ${data.get('name')}`,
+    `Контакт для ответа: ${data.get('contact')}`,
+    `Направление: ${data.get('project-type')}`,
+    `Задача: ${data.get('details')}`
+  ].join('\n');
+  const telegramUrl='https://t.me/yudokoy?text='+encodeURIComponent(message);
+  window.open(telegramUrl,'_blank','noopener,noreferrer');
+});
