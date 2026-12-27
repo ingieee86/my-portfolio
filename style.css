@@ -14,3 +14,6 @@
 .visual-sacivi .icon-star{width:.85em;height:.85em;vertical-align:-.1em}
 .visual-flow .flow-node .icon{width:1em;height:1em;vertical-align:-.15em}
 .honesty-note .icon-star{width:1em;height:1em;vertical-align:-.12em}
+
+/* SACIVI live project link */
+.project-tag-live{background:#d9e7a5;color:#172016}.modal-live-link{display:inline-flex;align-items:center;justify-content:center;gap:14px;margin-top:18px;padding:14px 18px;background:var(--lime);color:#111;text-decoration:none;font:800 10px 'DM Mono';letter-spacing:.08em;transition:transform .2s,background .2s}.modal-live-link:hover{transform:translateY(-2px);background:#d9e7a5}.modal-live-link[hidden]{display:none}
